@@ -1,16 +1,3 @@
-**--c**
-
-**--c **
-
-** --c **
-
-** --c**
-
-**--c***test*
-
-**--c** *test*
-
-
 # NAME
 
 openfortivpn - Client for PPP+TLS VPN tunnel services
@@ -18,25 +5,25 @@ openfortivpn - Client for PPP+TLS VPN tunnel services
 # SYNOPSIS
 
 **openfortivpn** \[*\<host\>*\[:*\<port\>*\]\] \[**-u** *\<user\>*\]
-\[**-p** *\<pass\>*\] \[**--cookie=** *\<cookie\>*\]
-\[**--cookie-on-stdin**\] \[**--pinentry=** *\<name\>*\]
-\[**--otp=** *\<otp\>*\] \[**--otp-prompt=** *\<prompt\>*\]
-\[**--otp-delay=** *\<delay\>*\] \[**--no-ftm-push**\]
-\[**--realm=** *\<realm\>*\] \[**--ifname=** *\<interface\>*\]
-\[**--set-routes=** *\<bool\>*\] \[**--no-routes**\]
-\[**--set-dns=** *\<bool\>*\] \[**--no-dns**\]
-\[**--half-internet-routes=** *\<bool\>*\] \[**--ca-file=** *\<file\>*\]
-\[**--user-cert=** *\<file\>*\] \[**--user-cert=** *pkcs11:*\]
-\[**--user-key=** *\<file\>*\] \[**--use-syslog**\]
-\[**--trusted-cert=** *\<digest\>*\] \[**--insecure-ssl**\]
-\[**--cipher-list=** *\<ciphers\>*\] \[**--min-tls=** *\<version\>*\]
-\[**--seclevel-1**\] \[**--pppd-use-peerdns=** *\<bool\>*\]
-\[**--pppd-no-peerdns**\] \[**--pppd-log=** *\<file\>*\]
-\[**--pppd-plugin=** *\<file\>*\] \[**--pppd-ipparam=** *\<string\>*\]
-\[**--pppd-ifname=** *\<string\>*\] \[**--pppd-call=** *\<name\>*\]
-\[**--pppd-accept-remote=** *\<bool\>*\]
-\[**--ppp-system=** *\<string\>*\] \[**--use-resolvconf=** *\<bool\>*\]
-\[**--persistent=** *\<interval\>*\] \[**-c** *\<file\>*\]
+\[**-p** *\<pass\>*\] \[**--cookie=***\<cookie\>*\]
+\[**--cookie-on-stdin**\] \[**--pinentry=***\<name\>*\]
+\[**--otp=***\<otp\>*\] \[**--otp-prompt=***\<prompt\>*\]
+\[**--otp-delay=***\<delay\>*\] \[**--no-ftm-push**\]
+\[**--realm=***\<realm\>*\] \[**--ifname=***\<interface\>*\]
+\[**--set-routes=***\<bool\>*\] \[**--no-routes**\]
+\[**--set-dns=***\<bool\>*\] \[**--no-dns**\]
+\[**--half-internet-routes=***\<bool\>*\] \[**--ca-file=***\<file\>*\]
+\[**--user-cert=***\<file\>*\] \[**--user-cert=***pkcs11:*\]
+\[**--user-key=***\<file\>*\] \[**--use-syslog**\]
+\[**--trusted-cert=***\<digest\>*\] \[**--insecure-ssl**\]
+\[**--cipher-list=***\<ciphers\>*\] \[**--min-tls=***\<version\>*\]
+\[**--seclevel-1**\] \[**--pppd-use-peerdns=***\<bool\>*\]
+\[**--pppd-no-peerdns**\] \[**--pppd-log=***\<file\>*\]
+\[**--pppd-plugin=***\<file\>*\] \[**--pppd-ipparam=***\<string\>*\]
+\[**--pppd-ifname=***\<string\>*\] \[**--pppd-call=***\<name\>*\]
+\[**--pppd-accept-remote=***\<bool\>*\]
+\[**--ppp-system=***\<string\>*\] \[**--use-resolvconf=***\<bool\>*\]
+\[**--persistent=***\<interval\>*\] \[**-c** *\<file\>*\]
 \[**-v\|-q**\]  
 **openfortivpn** --help  
 **openfortivpn** --version
@@ -54,35 +41,35 @@ Show the help message and exit.
 **--version**  
 Show version and exit.
 
-**-c ** *\<file\>*, **--config=** *\<file\>*  
+**-c** *\<file\>*,** --config=***\<file\>*  
 Specify a custom configuration file (default:
 /usr/local/etc/openfortivpn/config).
 
-**-u** *\<user\>*, **--username=** *\<user\>*  
+**-u** *\<user\>*,** --username=***\<user\>*  
 VPN account username.
 
-**-p ** *\<pass\>*, **--password=** *\<pass\>*  
+**-p** *\<pass\>*,** --password=***\<pass\>*  
 VPN account password in plain text. For a secure alternative, use
 pinentry or let openfortivpn prompt for the password.
 
-**--cookie=** *\<cookie\>*  
+**--cookie=***\<cookie\>*  
 A valid cookie (SVPNCOOKIE) to use in place of username and password.
 
 **--cookie-on-stdin**  
 Read the cookie (SVPNCOOKIE) from standard input.
 
-**--pinentry=** *\<name\>*  
+**--pinentry=***\<name\>*  
 The pinentry program to use. Allows supplying the password in a secure
 manner. For example: pinentry-gnome3 on Linux, or pinentry-mac on macOS.
 
-**-o ** *\<otp\>*, **--otp=** *\<otp\>*  
+**-o** *\<otp\>*,** --otp=***\<otp\>*  
 One-Time-Password.
 
-**--otp-prompt=** *\<prompt\>*  
+**--otp-prompt=***\<prompt\>*  
 Search for the OTP password prompt starting with the string
 *\<prompt\>*.
 
-**--otp-delay=** *\<delay\>*  
+**--otp-delay=***\<delay\>*  
 Set the amount of time to wait before sending the One-Time-Password. The
 delay time must be specified in seconds, where 0 means no wait (this is
 the default).
@@ -93,24 +80,24 @@ configured to allow two factor authentication through a push
 notification to the mobile application. If this option is provided,
 authentication based on OTP will be used instead.
 
-**--realm=** *\<realm\>*  
+**--realm=***\<realm\>*  
 Connect to the specified authentication realm. Defaults to empty, which
 is usually what you want.
 
-**--ifname=** *\<interface\>*  
+**--ifname=***\<interface\>*  
 Bind the connection to the specified network interface.
 
-**--set-routes=** *\<bool\>*, **--no-routes**  
+**--set-routes=***\<bool\>*,** --no-routes**  
 Set if openfortivpn should try to configure IP routes through the VPN
 when tunnel is up. If used multiple times, the last one takes priority.
 
-**--no-routes** is the same as **--set-routes=** *0*.
+**--no-routes** is the same as** --set-routes=***0*.
 
-**--half-internet-routes=** *\<bool\>*  
+**--half-internet-routes=***\<bool\>*  
 Set if openfortivpn should add two 0.0.0.0/1 and 128.0.0.0/1 routes with
 higher priority instead of replacing the default route.
 
-**--set-dns=** *\<bool\>*, **--no-dns**  
+**--set-dns=***\<bool\>*,** --no-dns**  
 Set if openfortivpn should add DNS name servers in /etc/resolv.conf when
 tunnel is up. Also a dns-suffix may be received from the peer and added
 to /etc/resolv.conf in the turn of adding the name servers. resolvconf
@@ -118,24 +105,24 @@ is instructed to do the update of the resolv.conf file if it is
 installed and --use-resolvconf is activated, otherwise openfortivpn
 prepends its changes to the existing content of the resolv.conf file.
 Note that there may be other mechanisms to update /etc/resolv.conf,
-e.g., **--pppd-use-peerdns** in conjunction with an ip-up-script, which
-may require that openfortivpn is called with **--no-dns**. **--no-dns**
-is the same as **--set-dns=** *0*.
+e.g.,** --pppd-use-peerdns** in conjunction with an ip-up-script, which
+may require that openfortivpn is called with** --no-dns**.** --no-dns**
+is the same as** --set-dns=***0*.
 
-**--use-resolvconf=** *\<bool\>*  
+**--use-resolvconf=***\<bool\>*  
 Set if openfortivpn should use resolvconf to add DNS name servers in
 /etc/resolv.conf. If it is set to false, the builtin fallback mechanism
 is used even if resolvconf is available.
 
-**--ca-file=** *\<file\>*  
+**--ca-file=***\<file\>*  
 Use specified PEM-encoded certificate bundle instead of system-wide
 store to verify the gateway certificate.
 
-**--user-cert=** *\<file\>*  
+**--user-cert=***\<file\>*  
 Use specified PEM-encoded certificate if the server requires
 authentication with a certificate.
 
-**--user-cert=** *pkcs11:*  
+**--user-cert=***pkcs11:*  
 Use at least the string pkcs11: for using a smartcard. It takes the full
 or a partial PKCS11-URI (p11tool --list-token-urls)
 
@@ -148,17 +135,17 @@ pkcs11:model=PKCS%2315%20emulated;manufacturer=piv_II;serial=012345678;token=som
 
 **This feature requires the OpenSSL PKCS engine!**
 
-**--user-key=** *\<file\>*  
+**--user-key=***\<file\>*  
 Use specified PEM-encoded key if the server requires authentication with
 a certificate.
 
-**--pem-passphrase=** *\<pass\>*  
+**--pem-passphrase=***\<pass\>*  
 Pass phrase for the PEM-encoded key.
 
 **--use-syslog**  
 Log to syslog instead of terminal.
 
-**--trusted-cert=** *\<digest\>*  
+**--trusted-cert=***\<digest\>*  
 Trust a given gateway. If classical TLS certificate validation fails,
 the gateway certificate will be matched against this value. *\<digest\>*
 is the X509 certificate's sha256 sum. The certificate has to be encoded
@@ -167,12 +154,12 @@ certificates.
 
 **--insecure-ssl**  
 Do not disable insecure TLS protocols/ciphers. If your server requires a
-specific cipher, consider using **--cipher-list** instead.
+specific cipher, consider using** --cipher-list** instead.
 
-**--cipher-list=** *\<ciphers\>*  
+**--cipher-list=***\<ciphers\>*  
 OpenSSL ciphers to use. If default does not work, you can try
 alternatives such as HIGH:!MD5:!RC4 or as suggested by the Cipher: line
-in the output of **openssl**(1) (e.g. AES256-GCM-SHA384):
+in the output of** openssl**(1) (e.g. AES256-GCM-SHA384):
 
 \$ openssl s_client -connect *\<host:port\>*
 
@@ -181,55 +168,55 @@ in the output of **openssl**(1) (e.g. AES256-GCM-SHA384):
 **Applies to TLS v1.2 or lower only, not to be used with TLS v1.3
 ciphers.**
 
-**--min-tls=** *\<version\>*  
+**--min-tls=***\<version\>*  
 Use minimum TLS version instead of system default. Valid values are 1.0,
 1.1, 1.2, 1.3.
 
 **--seclevel-1**  
-If **--cipher-list** is not specified, add @SECLEVEL=1 to the list of
+If** --cipher-list** is not specified, add @SECLEVEL=1 to the list of
 ciphers. This lowers limits on dh key.
 
 **Applies to TLS v1.2 or lower only.**
 
-**--pppd-use-peerdns=** *\<bool\>*, **--pppd-no-peerdns**  
+**--pppd-use-peerdns=***\<bool\>*,** --pppd-no-peerdns**  
 Whether to ask peer ppp server for DNS server addresses and let pppd
 rewrite /etc/resolv.conf. There is no mechanism to tell the dns-suffix
 to pppd. If the DNS server addresses are requested, also
-**--set-dns=** *1* may race with the mechanisms in pppd.
+**--set-dns=***1* may race with the mechanisms in pppd.
 
-**--pppd-no-peerdns** is the same as **--pppd-use-peerdns=** *0*.
+**--pppd-no-peerdns** is the same as** --pppd-use-peerdns=***0*.
 
-**--pppd-log=** *\<file\>*  
+**--pppd-log=***\<file\>*  
 Set pppd in debug mode and save its logs into *\<file\>*.
 
-**--pppd-plugin=** *\<file\>*  
+**--pppd-plugin=***\<file\>*  
 Use specified pppd plugin instead of configuring the resolver and routes
 directly.
 
-**--pppd-ipparam=** *\<string\>*  
+**--pppd-ipparam=***\<string\>*  
 Provides an extra parameter to the ip-up, ip-pre-up and ip-down scripts.
-See man **pppd(8)** for further details
+See man** pppd(8)** for further details
 
-**--pppd-ifname=** *\<string\>*  
+**--pppd-ifname=***\<string\>*  
 Set the ppp interface name. Only if supported by pppd. Patched versions
 of pppd implement this option but may not be available on your platform.
 
-**--pppd-call=** *\<name\>*  
+**--pppd-call=***\<name\>*  
 Drop usual arguments from pppd command line and add \`call \<name\>'
 instead. This can be useful on Debian and Ubuntu, where unprivileged
 users in group \`dip' can invoke \`pppd call \<name\>' to make pppd read
 and apply options from /etc/ppp/peers/\<name\> (including privileged
 ones).
 
-**--pppd-accept-remote=** *\<bool\>*  
+**--pppd-accept-remote=***\<bool\>*  
 Whether to invoke pppd with \`ipcp-accept-remote'. Enabling this option
 breaks pppd \< 2.5.0 but is required by newer pppd versions.
 
-**--ppp-system=** *\<string\>*  
+**--ppp-system=***\<string\>*  
 Only available if compiled for ppp user space client (e.g. on FreeBSD).
 Connect to the specified system as defined in /etc/ppp/ppp.conf
 
-**--persistent=** *\<interval\>*  
+**--persistent=***\<interval\>*  
 Run the VPN persistently in an endless loop and try to reconnect
 forever. The reconnect interval may be specified in seconds, where 0
 means no reconnect is done (this is the default).
@@ -247,10 +234,10 @@ connect command. It checks if one of the environment variables
 **https_proxy HTTPS_PROXY all_proxy ALL_PROXY** is set which are
 supposed to contain a string of the format  
 **http://\[host\]:\[port\]**  
-where **\[host\]** is the ip or the fully qualified host name of the
-proxy server **\[port\]** is the TCP port number where the proxy is
+where** \[host\]** is the ip or the fully qualified host name of the
+proxy server** \[port\]** is the TCP port number where the proxy is
 listening for incoming connections. If one of these variables is
-defined, **openfortivpn** tries to first establish a TCP connection to
+defined,** openfortivpn** tries to first establish a TCP connection to
 this proxy (plain HTTP, not encrypted), and then makes a request to
 connect to the VPN host as given on the command line or in the
 configuration file. The proxy is supposed to forward any subsequent
@@ -259,7 +246,7 @@ connection effectively is established between the client and the VPN
 host, and the proxy just acts as a forwarding instance on the lower
 level of the TCP connection.
 
-The following environment variables are set by **openfortivpn** and
+The following environment variables are set by** openfortivpn** and
 **pppd(8)** or its scripts can obtain information this way:  
 VPN_GATEWAY the ip of the gateway host  
 and for each route three variables are set up, where an integer number
@@ -270,14 +257,14 @@ VPN_ROUTE_MASK\_... the network mask for this route
 VPN_ROUTE_GATEWAY\_... the gateway for the current route entry
 
 If not compiled for pppd the pppd options and features that rely on them
-are not available. On FreeBSD **--ppp-system** is available instead.
+are not available. On FreeBSD** --ppp-system** is available instead.
 
 # CONFIGURATION
 
 Options can be taken from a configuration file. Options passed in the
 command line will override those from the configuration file, though.
 The default configuration file is /usr/local/etc/openfortivpn/config,
-but this can be set using the **-c** option. An empty template for the
+but this can be set using the** -c** option. An empty template for the
 configuration file is installed to
 /usr/local/share/openfortivpn/config.template
 
@@ -336,7 +323,7 @@ seclevel-1 = 0
 
 # SEE ALSO
 
-The **openfortivpn** home page
+The** openfortivpn** home page
 (*https://github.com/adrienverge/openfortivpn*) provides a short
-introduction in the **README** file and additional information under the
+introduction in the** README** file and additional information under the
 **Wiki** tab.
