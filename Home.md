@@ -41,7 +41,7 @@ Show the help message and exit.
 **--version**  
 Show version and exit.
 
-**-c** *\<file\>*, **--config=***\<file\>*  
+**-c*** *\<file\>*, **--config=***\<file\>*  
 Specify a custom configuration file (default:
 /usr/local/etc/openfortivpn/config).
 
