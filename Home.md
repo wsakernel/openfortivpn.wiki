@@ -41,11 +41,11 @@ Show the help message and exit.
 **--version**  
 Show version and exit.
 
-**-c*** *\<file\>*, **--config=***\<file\>*  
+**-c ***\<file\>*, **--config=***\<file\>*  
 Specify a custom configuration file (default:
 /usr/local/etc/openfortivpn/config).
 
-**-u ***\<user\>*, **--username=***\<user\>*  
+**-u** *\<user\>*, **--username=***\<user\>*  
 VPN account username.
 
 **-p ***\<pass\>*, **--password=***\<pass\>*  
@@ -327,4 +327,3 @@ The **openfortivpn** home page
 (*https://github.com/adrienverge/openfortivpn*) provides a short
 introduction in the **README** file and additional information under the
 **Wiki** tab.
-
