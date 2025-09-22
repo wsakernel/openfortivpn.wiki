@@ -13,7 +13,7 @@ openfortivpn - Client for PPP+TLS VPN tunnel services
 \[**--ifname=***\<interface\>*\] \[**--set-routes=***\<bool\>*\]
 \[**--no-routes**\] \[**--set-dns=***\<bool\>*\] \[**--no-dns**\]
 \[**--half-internet-routes=***\<bool\>*\] \[**--ca-file=***\<file\>*\]
-\[**--user-cert=***\<file\>*\] \[**--user-cert=***pkcs11:*\]
+\[**--user-cert=***\<file\>*\] \[**--user-cert=***"pkcs11:"*\]
 \[**--user-key=***\<file\>*\] \[**--use-syslog**\]
 \[**--trusted-cert=***\<digest\>*\] \[**--insecure-ssl**\]
 \[**--cipher-list=***\<ciphers\>*\] \[**--min-tls=***\<version\>*\]
@@ -131,15 +131,15 @@ store to verify the gateway certificate.
 Use specified PEM-encoded certificate if the server requires
 authentication with a certificate.
 
-**--user-cert=***pkcs11:*  
-Use at least the string pkcs11: for using a smartcard. It takes the full
-or a partial PKCS11-URI (p11tool --list-token-urls)
+**--user-cert=***"pkcs11:"*  
+Use at least the string "pkcs11:" for using a smartcard. It takes the
+full or a partial PKCS11-URI (p11tool --list-token-urls)
 
---user-cert=pkcs11:
+--user-cert="pkcs11:"
 
---user-cert=pkcs11:token=someuser
+--user-cert="pkcs11:token=someuser"
 
---user-cert=pkcs11:model=PKCS%2315%20emulated;manufacturer=piv_II;serial=012345678;token=someuser
+--user-cert="pkcs11:model=PKCS%2315%20emulated;manufacturer=piv_II;serial=012345678;token=someuser"
 
 **This feature requires the OpenSSL PKCS engine!**
 
