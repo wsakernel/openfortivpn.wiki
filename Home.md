@@ -6,12 +6,12 @@ openfortivpn - Client for PPP+TLS VPN tunnel services
 
 **openfortivpn** \[*\<host\>*\[:*\<port\>*\]\] \[**-u** *\<user\>*\]
 \[**-p** *\<pass\>*\] \[**--cookie=***\<cookie\>*\]
-\[**--cookie-on-stdin**\] \[**--pinentry=***\<name\>*\]
-\[**--otp=***\<otp\>*\] \[**--otp-prompt=***\<prompt\>*\]
-\[**--otp-delay=***\<delay\>*\] \[**--no-ftm-push**\]
-\[**--realm=***\<realm\>*\] \[**--ifname=***\<interface\>*\]
-\[**--set-routes=***\<bool\>*\] \[**--no-routes**\]
-\[**--set-dns=***\<bool\>*\] \[**--no-dns**\]
+\[**--cookie-on-stdin**\] \[**--saml-login\[=***\<port\>*\]\]
+\[**--pinentry=***\<name\>*\] \[**--otp=***\<otp\>*\]
+\[**--otp-prompt=***\<prompt\>*\] \[**--otp-delay=***\<delay\>*\]
+\[**--no-ftm-push**\] \[**--realm=***\<realm\>*\]
+\[**--ifname=***\<interface\>*\] \[**--set-routes=***\<bool\>*\]
+\[**--no-routes**\] \[**--set-dns=***\<bool\>*\] \[**--no-dns**\]
 \[**--half-internet-routes=***\<bool\>*\] \[**--ca-file=***\<file\>*\]
 \[**--user-cert=***\<file\>*\] \[**--user-cert=***pkcs11:*\]
 \[**--user-key=***\<file\>*\] \[**--use-syslog**\]
@@ -57,6 +57,15 @@ A valid cookie (SVPNCOOKIE) to use in place of username and password.
 
 **--cookie-on-stdin**  
 Read the cookie (SVPNCOOKIE) from standard input.
+
+**--saml-login\[=***\<port\>*\]  
+Create a temporary web server to receive a local SAML redirect
+operation. To login using SAML you just have to open
+\`\<your-vpn-domain\>/remote/saml/start?redirect=1' and follow the login
+steps. At the end of the login process, the page will be redirected to
+\`http://127.0.0.1:8020/?id=\<session-id\>'. The actual URL to use for
+the login, including the optional realm, is printed to the terminal when
+the web server it started.
 
 **--pinentry=***\<name\>*  
 The pinentry program to use. Allows supplying the password in a secure
@@ -126,12 +135,11 @@ authentication with a certificate.
 Use at least the string pkcs11: for using a smartcard. It takes the full
 or a partial PKCS11-URI (p11tool --list-token-urls)
 
---user-cert = pkcs11:
+--user-cert=pkcs11:
 
---user-cert = pkcs11:token=someuser
+--user-cert=pkcs11:token=someuser
 
---user-cert =
-pkcs11:model=PKCS%2315%20emulated;manufacturer=piv_II;serial=012345678;token=someuser
+--user-cert=pkcs11:model=PKCS%2315%20emulated;manufacturer=piv_II;serial=012345678;token=someuser
 
 **This feature requires the OpenSSL PKCS engine!**
 
