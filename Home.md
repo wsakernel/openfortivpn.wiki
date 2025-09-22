@@ -41,14 +41,14 @@ Show the help message and exit.
 **--version**  
 Show version and exit.
 
-**-c** *\<file\>*, **--config=***\<file\>*  
+**-c ***\<file\>*, **--config=***\<file\>*  
 Specify a custom configuration file (default:
 /usr/local/etc/openfortivpn/config).
 
-**-u** *\<user\>*, **--username=***\<user\>*  
+**-u ***\<user\>*, **--username=***\<user\>*  
 VPN account username.
 
-**-p** *\<pass\>*, **--password=***\<pass\>*  
+**-p ***\<pass\>*, **--password=***\<pass\>*  
 VPN account password in plain text. For a secure alternative, use
 pinentry or let openfortivpn prompt for the password.
 
@@ -62,7 +62,7 @@ Read the cookie (SVPNCOOKIE) from standard input.
 The pinentry program to use. Allows supplying the password in a secure
 manner. For example: pinentry-gnome3 on Linux, or pinentry-mac on macOS.
 
-**-o** *\<otp\>*, **--otp=***\<otp\>*  
+**-o ***\<otp\>*, **--otp=***\<otp\>*  
 One-Time-Password.
 
 **--otp-prompt=***\<prompt\>*  
