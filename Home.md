@@ -13,7 +13,7 @@ openfortivpn - Client for PPP+TLS VPN tunnel services
 \[**--ifname=***\<interface\>*\] \[**--set-routes=***\<bool\>*\]
 \[**--no-routes**\] \[**--set-dns=***\<bool\>*\] \[**--no-dns**\]
 \[**--half-internet-routes=***\<bool\>*\] \[**--ca-file=***\<file\>*\]
-\[**--user-cert=***\<file\>*\] \[**--user-cert=***"pkcs11:"*\]
+\[**--user-cert=***\<file\>*\] \[**--user-cert=**&#x200B;*pkcs11:*\]
 \[**--user-key=***\<file\>*\] \[**--use-syslog**\]
 \[**--trusted-cert=***\<digest\>*\] \[**--insecure-ssl**\]
 \[**--cipher-list=***\<ciphers\>*\] \[**--min-tls=***\<version\>*\]
@@ -100,7 +100,7 @@ Bind the connection to the specified network interface.
 Set if openfortivpn should try to configure IP routes through the VPN
 when tunnel is up. If used multiple times, the last one takes priority.
 
-**--no-routes** is the same as **--set-routes=***0*.
+**--no-routes** is the same as **--set-routes=**&#x200B;*0*.
 
 **--half-internet-routes=***\<bool\>*  
 Set if openfortivpn should add two 0.0.0.0/1 and 128.0.0.0/1 routes with
@@ -116,7 +116,7 @@ prepends its changes to the existing content of the resolv.conf file.
 Note that there may be other mechanisms to update /etc/resolv.conf,
 e.g., **--pppd-use-peerdns** in conjunction with an ip-up-script, which
 may require that openfortivpn is called with **--no-dns**. **--no-dns**
-is the same as **--set-dns=***"0"*.
+is the same as **--set-dns=**&#x200B;*0*.
 
 **--use-resolvconf=***\<bool\>*  
 Set if openfortivpn should use resolvconf to add DNS name servers in
@@ -131,15 +131,15 @@ store to verify the gateway certificate.
 Use specified PEM-encoded certificate if the server requires
 authentication with a certificate.
 
-**--user-cert=***"pkcs11:"*  
-Use at least the string "pkcs11:" for using a smartcard. It takes the
-full or a partial PKCS11-URI (p11tool --list-token-urls)
+**--user-cert=**&#x200B;*pkcs11:*  
+Use at least the string pkcs11: for using a smartcard. It takes the full
+or a partial PKCS11-URI (p11tool --list-token-urls)
 
---user-cert="pkcs11:"
+--user-cert=pkcs11:
 
---user-cert="pkcs11:token=someuser"
+--user-cert=pkcs11:token=someuser
 
---user-cert="pkcs11:model=PKCS%2315%20emulated;manufacturer=piv_II;serial=012345678;token=someuser"
+--user-cert=pkcs11:model=PKCS%2315%20emulated;manufacturer=piv_II;serial=012345678;token=someuser
 
 **This feature requires the OpenSSL PKCS engine!**
 
@@ -190,9 +190,9 @@ ciphers. This lowers limits on dh key.
 Whether to ask peer ppp server for DNS server addresses and let pppd
 rewrite /etc/resolv.conf. There is no mechanism to tell the dns-suffix
 to pppd. If the DNS server addresses are requested, also
-**--set-dns=***1* may race with the mechanisms in pppd.
+**--set-dns=**&#x200B;*1* may race with the mechanisms in pppd.
 
-**--pppd-no-peerdns** is the same as **--pppd-use-peerdns=***0*.
+**--pppd-no-peerdns** is the same as **--pppd-use-peerdns=**&#x200B;*0*.
 
 **--pppd-log=***\<file\>*  
 Set pppd in debug mode and save its logs into *\<file\>*.
