@@ -116,7 +116,7 @@ prepends its changes to the existing content of the resolv.conf file.
 Note that there may be other mechanisms to update /etc/resolv.conf,
 e.g., **--pppd-use-peerdns** in conjunction with an ip-up-script, which
 may require that openfortivpn is called with **--no-dns**. **--no-dns**
-is the same as **--set-dns=***0*.
+is the same as **--set-dns=***"0"*.
 
 **--use-resolvconf=***\<bool\>*  
 Set if openfortivpn should use resolvconf to add DNS name servers in
