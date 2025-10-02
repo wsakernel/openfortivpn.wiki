@@ -61,9 +61,9 @@ Read the cookie (SVPNCOOKIE) from standard input.
 **--saml-login\[=***\<port\>*\]  
 Create a temporary web server to receive a local SAML redirect
 operation. To login using SAML you just have to open
-\`\<your-vpn-domain\>/remote/saml/start?redirect=1' and follow the login
+`'<your-vpn-domain>/remote/saml/start?redirect=1'` and follow the login
 steps. At the end of the login process, the page will be redirected to
-\`http://127.0.0.1:8020/?id=\<session-id\>'. The actual URL to use for
+`'http://127.0.0.1:8020/?id=<session-id>'`. The actual URL to use for
 the login, including the optional realm, is printed to the terminal when
 the web server it started.
 
@@ -210,14 +210,14 @@ Set the ppp interface name. Only if supported by pppd. Patched versions
 of pppd implement this option but may not be available on your platform.
 
 **--pppd-call=***\<name\>*  
-Drop usual arguments from pppd command line and add \`call \<name\>'
+Drop usual arguments from pppd command line and add *call \<name\>*
 instead. This can be useful on Debian and Ubuntu, where unprivileged
-users in group \`dip' can invoke \`pppd call \<name\>' to make pppd read
+users in group *dip* can invoke *pppd call \<name\>* to make pppd read
 and apply options from /etc/ppp/peers/\<name\> (including privileged
 ones).
 
 **--pppd-accept-remote=***\<bool\>*  
-Whether to invoke pppd with \`ipcp-accept-remote'. Enabling this option
+Whether to invoke pppd with *ipcp-accept-remote*. Enabling this option
 breaks pppd \< 2.5.0 but is required by newer pppd versions.
 
 **--ppp-system=***\<string\>*  
