@@ -1,6 +1,6 @@
 # NAME
 
-openfortivpn-ninja - Client for PPP+TLS VPN tunnel services
+openfortivpn - Client for PPP+TLS VPN tunnel services
 
 # SYNOPSIS
 
